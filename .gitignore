@@ -1,0 +1,7 @@
+config.json
+.spotify_token
+__pycache__/
+*.pyc
+build/
+dist/
+*.spec

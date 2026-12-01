@@ -1,0 +1,15 @@
+PySide6
+SpeechRecognition
+PyAudio
+pyttsx3
+requests
+spotipy
+pycaw
+comtypes
+screen-brightness-control
+psutil
+pyautogui
+pygetwindow
+pypdf
+python-docx
+Pillow

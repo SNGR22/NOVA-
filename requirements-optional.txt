@@ -1,0 +1,3 @@
+# Only for offline speech recognition (set "stt": "whisper" in config.json)
+faster-whisper
+numpy
