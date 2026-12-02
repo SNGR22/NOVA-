@@ -2,8 +2,9 @@ name: Build Windows app
 
 on:
   push:
-    tags: ["v*"]      # pushing a tag like v0.3.0 builds and publishes a release
-  workflow_dispatch:   # or run it by hand from the Actions tab
+    branches:
+      - main
+  workflow_dispatch:
 
 permissions:
   contents: write
